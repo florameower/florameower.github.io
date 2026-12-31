@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pocket Adjourner: the whole docket</title>
+<meta name="description" content="Seven games from Murder, Incorporated, reviewed by the magazine that lives inside them. We made them, so we say what’s wrong with each one too.">
+<meta property="og:title" content="Pocket Adjourner: the whole docket">
+<meta property="og:description" content="Seven games from Murder, Incorporated, reviewed by the magazine that lives inside them. We made them, so we say what’s wrong with each one too.">
+<meta property="og:image" content="https://florameower.github.io/pocket-adjourner/img/fifth-chair.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23e8414f'/><path d='M8 3h12v13h5v4h-2v9h-3v-9h-9v9H8z' fill='%23ffd94a'/></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;700&family=Jersey+15&display=swap" rel="stylesheet">
+<style>
+:root{--red:#e8414f;--deepred:#b3202f;--ink:#14143a;--paper:#fffff4;--sun:#ffd94a;--blue:#1c5fbf}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.1875rem/1.5 "Alegreya Sans",Candara,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto;image-rendering:pixelated}
+.wrap{max-width:1120px;margin:0 auto;padding-left:clamp(16px,4vw,40px);padding-right:clamp(16px,4vw,40px)}
+h1,h2,dt{font-family:"Jersey 15","Alegreya Sans",sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.4rem,4.6vw,3.3rem);color:var(--blue)}
+p{margin:.8em 0 0;max-width:66ch}
+ul{margin:.8em 0 0;padding-left:1.1em;max-width:66ch}
+li+li{margin-top:.45em}
+a{color:var(--blue);text-underline-offset:.18em}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;background:var(--sun);color:var(--ink)}
+figure{margin:0}
+figcaption{font-size:1rem;margin-top:.5em}
+header{background:var(--red)}
+header .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:18px}
+.mast{width:min(100%,760px)}
+header a{color:var(--ink);font-weight:700}
+.cover{background:var(--ink);display:grid;grid-template-columns:3fr 2fr;max-width:1440px;margin:0 auto}
+.coverart img{width:100%;height:100%;object-fit:cover;object-position:0 50%}
+.lines{background:var(--sun);color:var(--ink);padding:clamp(22px,3.4vw,48px);display:flex;flex-direction:column;justify-content:center}
+h1{font-size:clamp(3.6rem,6.6vw,5.6rem);line-height:.88}
+.deck{font-size:1.45rem;line-height:1.3}
+.lines ul{list-style:none;padding:0;margin-top:1.6rem}
+.lines li{border-top:3px solid var(--ink);margin:0}
+.lines li a{display:block;color:var(--ink);font-weight:700;font-size:1.25rem;line-height:1.25;padding:.6em 0;text-decoration:none}
+.lines li a:hover{text-decoration:underline}
+.intro{padding-top:clamp(28px,5vw,56px);padding-bottom:clamp(28px,5vw,56px)}
+.intro h2{margin-top:1.6rem}
+.notice{border:4px solid var(--ink);padding:.9em 1.2em 1em;max-width:calc(66ch + 2.4em);margin-bottom:1.6rem}
+.notice p{margin:0}
+table{border-collapse:collapse;width:100%;margin-top:1rem}
+th,td{text-align:left;vertical-align:top;padding:.6em 1em .6em 0;border-bottom:2px solid var(--ink)}
+thead th{border-bottom-width:4px}
+.games{padding-top:clamp(20px,4vw,40px);padding-bottom:clamp(40px,6vw,80px)}
+article{display:grid;grid-template-columns:1fr 1fr;grid-template-areas:"pic copy" "verdict copy";grid-template-rows:auto 1fr;gap:20px clamp(24px,4vw,56px);align-items:start;padding-top:clamp(40px,6vw,76px)}
+article figure{grid-area:pic}.copy{grid-area:copy}.verdict{grid-area:verdict}
+article figure img{width:100%;border:4px solid var(--ink)}
+.score{display:grid;gap:8px}
+.score p{margin:0}
+.chairs{display:flex;gap:8px}
+.chairs svg{width:36px;height:48px}
+.play{margin-top:1.2rem}
+.play a{display:inline-block;background:var(--deepred);color:#fff;font-weight:700;text-decoration:none;padding:.55em 1.1em}
+.play a:hover{background:var(--ink)}
+.play a:focus-visible{background:var(--ink);color:#fff}
+.built{background:var(--ink);color:var(--paper);padding:clamp(36px,6vw,72px) 0}
+.built h2{color:var(--sun)}
+.built a{color:var(--sun)}
+dl{display:grid;grid-template-columns:repeat(3,1fr);gap:28px clamp(24px,4vw,48px);margin:1.6rem 0 0}
+dt{font-size:1.75rem}
+dd{margin:.35em 0 0}
+.ends{display:grid;grid-template-columns:6fr 5fr;gap:32px clamp(24px,4vw,56px);align-items:start;padding-top:clamp(36px,6vw,72px);padding-bottom:clamp(28px,4vw,48px)}
+.ends h2+ul+h2{margin-top:2rem}
+.ends ul{list-style:none;padding:0}
+.ends figure img{border:4px solid var(--ink)}
+footer{font-size:1rem;padding-bottom:40px}
+@media(max-width:820px){
+.cover,article,.ends{grid-template-columns:minmax(0,1fr)}
+article{grid-template-areas:"pic" "copy" "verdict";grid-template-rows:auto}
+dl{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:640px){
+thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+tr{display:block;border-bottom:2px solid var(--ink);padding:.6em 0}
+th,td{display:block;border:0;padding:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap"><img class="mast" src="img/masthead.png" width="590" height="58" alt="Pocket Adjourner"><a href="https://florameower.github.io/">All the games</a></div>
+</header>
+<main>
+<section class="cover">
+<div class="coverart"><img src="img/fifth-chair.png" width="720" height="480" alt="A paper ghost called Lapsed Permit blocks an aisle of filing shelves. The caption says it would like a word."></div>
+<div class="lines">
+<h1>The whole docket</h1>
+<p class="deck">Seven games, one filing cabinet, and nobody hurt.</p>
+<ul>
+<li><a href="#odd-meter">We crashed. It took three seconds.</a></li>
+<li><a href="#right-of-way">The barrier would like an apology</a></li>
+<li><a href="#chain-of-title">A small folder, forty chapters long</a></li>
+<li><a href="#built">How they’re put together</a></li>
+</ul>
+</div>
+</section>
+<section class="wrap intro">
+<div class="notice"><p><strong>Read this first.</strong> Pocket Adjourner is the magazine tucked inside these games, and the people who make the games write it. This is us reviewing our own work. We’ve tried to be fair, and we list what’s wrong with everything, but nothing here is an independent opinion.</p></div>
+<p>Our front page holds seven games you can open in a browser. All of them wear the colors of Murder, Incorporated, a Brooklyn firm chartered in 1944 whose only crime is filing. You’d expect one joke, told seven times. What you get is two role-playing games, a dungeon that invents itself, a rally with a prog album in the glovebox, an afternoon off, eight planets, and a patch.</p>
+<p>Paperwork turns out to be a good thing to build games on. It has rules, it has an order, and everybody already knows how it feels to be stopped by it.</p>
+<h2>How we score</h2>
+<p>Out of five chairs. House policy caps every score at four, because the fifth chair is in dispute. Under each score we say what’s keeping it empty.</p>
+</section>
+<section class="wrap">
+<h2>The docket at a glance</h2>
+<table>
+<thead><tr><th scope="col">Game</th><th scope="col">What it is</th><th scope="col">Runs on</th><th scope="col">State</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="#chain-of-title">Chain of Title</a></th><td>Pixel-art role-playing game in forty chapters</td><td>Browser, Windows</td><td>Beta</td></tr>
+<tr><th scope="row"><a href="#fifth-chair">The Fifth Chair</a></th><td>First-person party RPG</td><td>Game Boy Advance, browser</td><td>Out now</td></tr>
+<tr><th scope="row"><a href="#deep-minutes">Deep Minutes</a></th><td>Dungeon crawler with invented floors</td><td>Game Boy Advance, browser</td><td>Alpha</td></tr>
+<tr><th scope="row"><a href="#downtime">Downtime</a></th><td>Racing, golf, fishing and three small games</td><td>Game Boy Advance, browser</td><td>Early version</td></tr>
+<tr><th scope="row"><a href="#right-of-way">Right of Way</a></th><td>Deliver a chair across an open planet, with eight to choose from</td><td>Game Boy Advance, browser</td><td>Early build</td></tr>
+<tr><th scope="row"><a href="#odd-meter">Odd Meter</a></th><td>Cockpit rally game and prog album</td><td>Game Boy Advance, browser</td><td>Out now</td></tr>
+<tr><th scope="row"><a href="#dirtyness-racing">Dirtyness Racing patch</a></th><td>Fan patch for an NES racer</td><td>NES, with your own copy</td><td>Out now</td></tr>
+</tbody>
+</table>
+</section>
+<section class="wrap games">
+<article id="chain-of-title">
+<figure><img src="img/chain-of-title.png" width="1280" height="720" alt="A fight: three party members on a grid of nine, facing a large orange chair with teeth"></figure>
+<div class="copy">
+<h2>Chain of Title</h2>
+<p>Maria Santos reads documents from the bottom up, because the bottom of a page is where people are in a hurry. One December morning she finds a 1944 certificate with no expiry date. “You opened a case file?” asks the clerk at the counter. “I opened a folder,” she says. “It is a small folder.” It has forty chapters in it.</p>
+<p>The clever part is the seating plan. Your party stands on a grid of nine, and everyone has a color that strengthens the people in their row and their column, never the ones on the diagonal. Each round, one person in each column acts. So before anybody swings at a Lapsed Permit, you’ve already played a small puzzle about who sits next to whom.</p>
+<p>It’s the big one: five acts, two endings, and a deep dungeon under Fulton Street that takes your levels away at the door.</p>
+</div>
+<div class="verdict">
+<div class="score"><span class="chairs" role="img" aria-label="Four chairs out of five"><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="#e8414f" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="#e8414f" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="#e8414f" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="#e8414f" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="none" stroke="#14143a" stroke-width="1.6" stroke-dasharray="3 2.4" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg></span><p><strong>Four chairs out of five.</strong> The fifth is empty because this is a beta. It’s been tested on one Windows 10 PC, in Edge and Chrome, and the balance is still being tuned.</p></div>
+<p class="play"><a href="https://florameower.github.io/chain-of-title/">Play the Chain of Title beta</a></p>
+</div>
+</article>
+<article id="fifth-chair">
+<figure><img src="img/fortieth-floor.png" width="720" height="480" alt="A black and gold hall with emerald panels and the city at night outside"></figure>
+<div class="copy">
+<h2>The Fifth Chair</h2>
+<p>The minutes list one chair too many. Four people ride a freight car in under the building and walk up through it to find out whose it is, past brick, brass mailboxes and a sign that says PLEASE DO NOT LEAN.</p>
+<p>Everything that stops you wears a stack of seals. Santos breaks the date, Welleson the number, Kane the name, Feld the seal, and it has to be the lowest one first. Get it right and a purple VOID lands on your opponent like a rubber stamp. It loses its turn and takes double. Our first fight was against two bundles of loose paper, and it closed with a receipt: “Resolved. Fee $14: $11 to you, $3 to them.”</p>
+<p>The corridors are the handsomest thing we’ve put on this machine, and the soundtrack is nine tracks built on one theme, which every floor plays backwards.</p>
+</div>
+<div class="verdict">
+<div class="score"><span class="chairs" role="img" aria-label="Four chairs out of five"><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="#e8414f" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="#e8414f" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="#e8414f" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="#e8414f" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="none" stroke="#14143a" stroke-width="1.6" stroke-dasharray="3 2.4" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg></span><p><strong>Four chairs out of five.</strong> The fifth is empty because shelves look like shelves. We walked into the same one more than once, and the map lives a button press away, under START.</p></div>
+<p class="play"><a href="https://florameower.github.io/fifth-chair/">Play The Fifth Chair</a></p>
+</div>
+</article>
+<article id="deep-minutes">
+<figure><img src="img/deep-minutes.png" width="720" height="480" alt="A tall hall at sunset, with four clerks along the walls and a red chair at the far end"></figure>
+<div class="copy">
+<h2>Deep Minutes</h2>
+<p>The next Fifth Chair game throws away the building and makes a new one each time. Pick a genre, an institution and a twist, and it assembles five cases with their own floors, clues and culprit. A machine solves every floor before you’re let in. Whether it’s fun, as the game’s own page puts it, is a matter for the committee.</p>
+<p>There are two written chapters as well, and they’re where the wit is. Chapter one serves a legal notice on a TV drama that films your cases a day early. A caption reads: “9:02 in the morning. Rain, added later.” In the detectives’ office, a string on the evidence board leads all the way round the room to a photograph of you, following the string.</p>
+<p>The songs are composed as you play, and some are sung.</p>
+</div>
+<div class="verdict">
+<div class="score"><span class="chairs" role="img" aria-label="Four chairs out of five"><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="#e8414f" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="#e8414f" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="#e8414f" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="#e8414f" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="none" stroke="#14143a" stroke-width="1.6" stroke-dasharray="3 2.4" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg></span><p><strong>Four chairs out of five.</strong> The fifth is empty because it’s an alpha. Two of eight planned chapters are written, saves may not survive the next build, and the rule on our first floor (“Step off a SEAL plate, and only NUMBER grilles stay open”) took us most of that floor to understand.</p></div>
+<p class="play"><a href="https://florameower.github.io/fifth-chair/deep-minutes/">Play the Deep Minutes alpha</a></p>
+</div>
+</article>
+<article id="downtime">
+<figure><img src="img/downtime.png" width="720" height="480" alt="Somebody in a hat fishing under a violet sky, a red folding chair beside them"></figure>
+<div class="copy">
+<h2>Downtime</h2>
+<p>Downtime is Deep Minutes’ afternoon off, on a cartridge of its own. The download is 710 KB, and it holds six things to do instead of work.</p>
+<ul><li><strong>Racing:</strong> circuits against seven rivals, rally stages against the clock, and seasons of both. We started last of eight and were still last when we left.</li><li><strong>Planetary Golf:</strong> each planet has its own courses, and gravity changes with it. Our opening drive found the fairway, and we retired undefeated.</li><li><strong>Line of Inquiry:</strong> quiet fishing with a permit to fill. What you land can move into the office tank.</li><li><strong>Solid Alibi:</strong> a stealth puzzle where you do every job twice, once to be seen and once to be nobody.</li><li><strong>Rent Control:</strong> falling tenants. A full floor is a fire hazard and gets evicted, so the trick is to nearly finish everything.</li><li><strong>Itemized:</strong> a little dungeon crawl where a clerk on every staircase taxes what you declare.</li></ul>
+<p>Rent Control is the one that got into our heads. It takes the oldest habit in puzzle games, completing the line, and charges you for it.</p>
+</div>
+<div class="verdict">
+<div class="score"><span class="chairs" role="img" aria-label="Four chairs out of five"><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="#e8414f" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="#e8414f" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="#e8414f" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="#e8414f" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="none" stroke="#14143a" stroke-width="1.6" stroke-dasharray="3 2.4" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg></span><p><strong>Four chairs out of five.</strong> The fifth is empty because the small games are so new. A machine has finished every job, building and case in them, and people have only just started.</p></div>
+<p class="play"><a href="https://florameower.github.io/downtime/">Play Downtime</a></p>
+</div>
+</article>
+<article id="right-of-way">
+<figure><img src="img/right-of-way.png" width="720" height="480" alt="A red skiff lifts off between tall buildings at sunset"></figure>
+<div class="copy">
+<h2>Right of Way</h2>
+<p>Somebody, somewhere, is always one chair short. You carry a folding one to them on foot, by truck, by flying skiff, or from the back of a cab. There are eight planets to do it on, with no loading between walking, driving and flying. We tried the moon. It’s called Hakaun Pending, and the game introduced it with “Every crater is an open ticket.”</p>
+<p>We took the truck. We met a checkpoint at about 97 kilometers an hour, and the game took it well: “It has been written down in three places. Heat goes up. The barrier would like an apology.” At the far end, the clerk signed for our chair. “They’ve unfolded it. Nobody is sitting down.”</p>
+<p>It’s also the front door to the other games. Some towns have a circuit, a golf course or somewhere to fish, and each brings you back to the spot you left.</p>
+</div>
+<div class="verdict">
+<div class="score"><span class="chairs" role="img" aria-label="Four chairs out of five"><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="#e8414f" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="#e8414f" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="#e8414f" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="#e8414f" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="none" stroke="#14143a" stroke-width="1.6" stroke-dasharray="3 2.4" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg></span><p><strong>Four chairs out of five.</strong> The fifth is empty because most of the game is still a plan. There’s one kind of errand and one opponent, you can’t go inside the buildings, and towns make it work harder than the open road does.</p></div>
+<p class="play"><a href="https://florameower.github.io/fifth-chair/right-of-way/">Play the Right of Way early build</a></p>
+</div>
+</article>
+<article id="odd-meter">
+<figure><img src="img/odd-meter.png" width="960" height="640" alt="A snowy mountain road seen over the steering wheel, with 9/8 on the dashboard"></figure>
+<div class="copy">
+<h2>Odd Meter</h2>
+<p>Rowan Vale inherits a rally car, a box of parking fines and a cassette that won’t come out of the dashboard. The tape is an unfinished album by Rowan’s mother, Odile. A reel is hidden at each of six stages, and each stage runs in its own time signature: gravel in 7/8, sand in 5/4, mud in 11/8. Moss, once Odile’s drummer, reads the corners. Rowan asks what the difference is between that and drumming. “None,” Moss says. “You count, or you crash.”</p>
+<p>We crashed. It took about three seconds and one rock. The autopilot drove the rest and brought us home fifth of six, and we’re calling it a team result. “We finished,” said Moss. “Do you know how many people don’t finish?”</p>
+<p>It looks lovely through that windscreen, and the replays have a free camera.</p>
+</div>
+<div class="verdict">
+<div class="score"><span class="chairs" role="img" aria-label="Four chairs out of five"><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="#e8414f" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="#e8414f" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="#e8414f" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="#e8414f" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg><svg viewBox="0 0 24 32" aria-hidden="true"><path fill="none" stroke="#14143a" stroke-width="1.6" stroke-dasharray="3 2.4" d="M4 2h12v14h5v4h-2v10h-3V20H7v10H4z"/></svg></span><p><strong>Four chairs out of five.</strong> The fifth is empty because the first corner takes no prisoners. New drivers should choose the Story pace and lift before the bend.</p></div>
+<p class="play"><a href="https://florameower.github.io/odd-meter/">Play Odd Meter</a></p>
+</div>
+</article>
+<article id="dirtyness-racing">
+<figure><img src="img/dirtyness-racing.png" width="1000" height="350" alt="Poster: a black sedan and a figure in a hat under a streetlamp"><figcaption>The patch page’s poster, not a picture of the game.</figcaption></figure>
+<div class="copy">
+<h2>Dirtyness Racing: Murder, Incorporated</h2>
+<p>This is the smallest item on the docket and the only one that isn’t our game. It’s a 6.8 KB fan patch for somebody else’s NES racer. It changes the pause menu, tidies the card between legs and adjusts the palettes.</p>
+<p>You bring your own copy of the original. The page checks that it’s exactly the right file, applies the patch in your browser, and doesn’t hand out the game itself.</p>
+</div>
+<div class="verdict">
+<div class="score"><p><strong>No score.</strong> We recused ourselves. We’ve only read the page, and the racing belongs to the people who made it.</p></div>
+<p class="play"><a href="https://florameower.github.io/dirtyness-racing-patch/">Open the patch page</a></p>
+</div>
+</article>
+</section>
+<section class="built" id="built">
+<div class="wrap">
+<h2>How they’re put together</h2>
+<dl>
+<div><dt>Game files you can keep</dt><dd>The five Game Boy Advance games are ROMs you can download and open in an emulator, as well as play on the page.</dd></div>
+<div><dt>Small on purpose</dt><dd>Deep Minutes fits its floor inventor, its music and its afternoon off into a 1.1 MB download.</dd></div>
+<div><dt>Machines test first</dt><dd>Every invented floor in Deep Minutes is solved before you see it, and a robot delivers chairs in Right of Way.</dd></div>
+<div><dt>Music made on the spot</dt><dd>Deep Minutes and Right of Way compose their songs while you play. Chain of Title’s band is six parts, all played by your computer.</dd></div>
+<div><dt>Open files</dt><dd><a href="https://github.com/florameower/fifth-chair/tree/main/source">The source code, art and music tools for The Fifth Chair</a> are public. They contain spoilers.</dd></div>
+<div><dt>Borrowed, with thanks</dt><dd>The pages play Game Boy Advance games through EmulatorJS and its mGBA core, which are other people’s work.</dd></div>
+</dl>
+</div>
+</section>
+<section class="wrap ends">
+<div>
+<h2>Where to start</h2>
+<ul>
+<li><strong>Ten minutes:</strong> <a href="#odd-meter">Odd Meter</a>, on Story pace.</li>
+<li><strong>An evening:</strong> <a href="#fifth-chair">The Fifth Chair</a>, from the sub-basement up.</li>
+<li><strong>A long winter:</strong> <a href="#chain-of-title">Chain of Title</a>.</li>
+<li><strong>To watch something being built:</strong> <a href="#deep-minutes">Deep Minutes</a> and <a href="#right-of-way">Right of Way</a>.</li>
+</ul>
+<h2>How we played</h2>
+<p>We played the builds on the site on December 30, 2026, in short sessions, and finished none of them. We went back to Right of Way on December 31 for its new planets. The Fifth Chair, Deep Minutes, Downtime, Right of Way and Odd Meter ran in an emulator, not on a real console. Of Chain of Title we saw the opening in a browser, then read the handbook and the script. Anything we say beyond that comes from the games’ own pages.</p>
+</div>
+<figure><img src="img/magazine-page.png" width="720" height="480" alt="A page of Pocket Adjourner on a Game Boy Advance screen: Itemized gets 4 forms out of 5, with three tips from the tester"><figcaption>The magazine as it looks inside Downtime. Choose MAGAZINE on any of the three small games.</figcaption></figure>
+</section>
+</main>
+<footer class="wrap"><p>All persons and firms in these games are fictional. Game Boy Advance is a trademark of Nintendo, which has no connection with them. Dirtyness Racing belongs to its creators.</p><p><a href="https://florameower.github.io/">Back to all the games</a></p></footer>
+</body>
+</html>
